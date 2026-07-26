@@ -1,0 +1,18 @@
+Continue working on my portfolio website in C:\xampp\htdocs\Piyush (runs at
+http://localhost/Piyush via XAMPP Apache). Check your project memory and read
+index.php, admin.php, data/portfolio.json and assets/js to understand the
+current state before changing anything.
+
+Quick context: I am Piyush Yadav, System Administrator & Cloud Architect
+(3 years experience). The site is a dark data-center themed portfolio with:
+live NOC dashboard (api/stats.php), interactive Linux terminal, AWS
+architecture diagram (Cloudflare -> ELB -> VPC, no Route 53), reverse-proxy
+showcase (8 servers behind one static IP), live fail2ban demo, animated
+background. Everything is content-driven from data/portfolio.json and edited
+through admin.php (password login with fail2ban-style IP lockout, email
+password reset to piyushyadav2497@gmail.com, resume.pdf upload, live ATS
+score panel targeting 80-90+). resume-ats.php is the ATS-friendly printable
+resume. No database - everything is file-based. No Python/Node on this PC,
+only XAMPP PHP.
+
+Task: [describe what you want next]
