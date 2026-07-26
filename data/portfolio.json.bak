@@ -1,0 +1,112 @@
+{
+  "profile": {
+    "name": "Piyush Yadav",
+    "roles": ["System Administrator", "Cloud Architect", "AWS Infrastructure Engineer", "Linux Server Admin", "Automation Enthusiast"],
+    "tagline": "2.5+ years running production infrastructure — AWS · Linux · Networking · Hosting",
+    "summary": [
+      "System Administrator & Cloud Architect with 2.5+ years of experience in AWS cloud infrastructure, Linux server administration, networking, and website hosting. Skilled in server setup, cloud deployment, DNS configuration, SSL installation, and automated backups.",
+      "Experienced in managing secure and scalable environments with minimal downtime. Dedicated to delivering reliable IT support and efficient technical solutions."
+    ]
+  },
+  "stats": [
+    { "value": "2.5", "label": "Years Experience" },
+    { "value": "50", "label": "Websites Backed Up" },
+    { "value": "8", "label": "Servers Reverse-Proxied" },
+    { "value": "70", "label": "Endpoints Managed" }
+  ],
+  "facts": [
+    { "key": "Location", "value": "Rohini, Delhi — India" },
+    { "key": "Role", "value": "System Administrator & Cloud Architect" },
+    { "key": "Company", "value": "Indev Consultancy Pvt. Ltd., Noida" },
+    { "key": "Education", "value": "B.A. — Delhi University (2021)" },
+    { "key": "Training", "value": "AWS, Linux & CCNA — Ducat · 1-Year Computer Diploma" },
+    { "key": "Languages", "value": "English · Hindi" }
+  ],
+  "skills": [
+    { "title": "☁️ Cloud Platforms", "items": [
+      { "label": "AWS — EC2 · S3 · VPC · Route 53 · Auto Scaling", "level": 90 },
+      { "label": "Hosting — GoDaddy · SiteGround · Hostinger", "level": 85 },
+      { "label": "Cloudflare — DNS · SSL · DDoS Protection", "level": 82 }
+    ]},
+    { "title": "🐧 Operating Systems", "items": [
+      { "label": "Linux — Ubuntu", "level": 92 },
+      { "label": "Linux — RHEL", "level": 85 },
+      { "label": "Windows Server / Desktop Support", "level": 80 }
+    ]},
+    { "title": "🌐 Networking", "items": [
+      { "label": "LAN / WAN · Routers · Switches", "level": 85 },
+      { "label": "DNS — A · CNAME · MX · SPF · DKIM · DMARC", "level": 88 },
+      { "label": "Port Forwarding · Reverse Proxy", "level": 80 }
+    ]},
+    { "title": "🖥️ Server Administration", "items": [
+      { "label": "Apache · MySQL · FTP · SSH", "level": 90 },
+      { "label": "cPanel / WHM · CyberPanel", "level": 88 },
+      { "label": "SSL — Certbot / Let's Encrypt", "level": 86 }
+    ]},
+    { "title": "⚙️ Automation", "items": [
+      { "label": "Bash Scripting", "level": 85 },
+      { "label": "Crontab Scheduling", "level": 88 },
+      { "label": "rsync Backup Automation", "level": 87 }
+    ]},
+    { "title": "🤝 Soft Skills", "items": [
+      { "label": "Teamwork", "level": 90 },
+      { "label": "Ownership", "level": 92 },
+      { "label": "Time Management", "level": 88 }
+    ]}
+  ],
+  "experience": [
+    {
+      "role": "System Administrator & Cloud Architect",
+      "period": "Sep 2023 — Present",
+      "org": "Indev Consultancy Pvt. Ltd. — Noida, UP, India",
+      "points": [
+        "Managed and maintained IT infrastructure to ensure 24/7 uptime and scalability.",
+        "Handled Linux servers, Apache, MySQL, FTP, and SSH across production environments.",
+        "Designed and deployed scalable cloud infrastructure on AWS using EC2, ELB, and Auto Scaling.",
+        "Configured secure AWS networking — VPC, VPC Peering, Route Tables, Elastic IPs, Route 53 — with firewall-level security controls.",
+        "Migrated websites and applications between GoDaddy, SiteGround, Hostinger, and AWS.",
+        "Configured DNS records (A, AAAA, CNAME, MX, TXT — SPF, DKIM, DMARC) for domain and email services.",
+        "Implemented SSL certificates in Linux environments using Certbot with Apache.",
+        "Managed 70+ desktops/laptops, printer setups, and hardware inventories."
+      ]
+    }
+  ],
+  "projects": [
+    { "icon": "🚀", "title": "Scalable AWS Infrastructure Deployment",
+      "desc": "Designed and deployed scalable cloud infrastructure on AWS using EC2, Elastic Load Balancer and Auto Scaling to ensure high availability and performance optimization.",
+      "tags": ["AWS", "EC2", "ELB", "Auto Scaling"] },
+    { "icon": "🔒", "title": "Secure VPC & Network Architecture",
+      "desc": "Configured secure AWS networking environments — VPC, VPC Peering, Route Tables, Elastic IPs and Route 53 — with firewall-level security controls protecting production.",
+      "tags": ["VPC", "Route 53", "Security"] },
+    { "icon": "🔀", "title": "Multi-Server Reverse Proxy Architecture",
+      "desc": "Connected 8 in-house servers through a single static IP via reverse proxy configuration — secure routing, centralized access management and optimized internal traffic flow.",
+      "tags": ["Reverse Proxy", "Networking", "Linux"] },
+    { "icon": "🛡️", "title": "SSL Deployment & Web Server Hardening",
+      "desc": "Generated and deployed SSL certificates using Certbot with Apache on Linux. Configured secure HTTPS environments and optimized server configuration.",
+      "tags": ["Certbot", "Apache", "HTTPS"] },
+    { "icon": "💾", "title": "Automated Backup System — 50+ Websites",
+      "desc": "Developed automated backup solutions using rsync and crontab scheduling for over 50 websites, with incremental backup strategies and disaster recovery planning.",
+      "tags": ["rsync", "crontab", "Bash", "DR"] },
+    { "icon": "📦", "title": "Large-Scale Website Migration",
+      "desc": "Migrated WordPress, CodeIgniter 4 and CMS platforms between GoDaddy, SiteGround, Hostinger, AWS and local servers — data integrity with near-zero downtime.",
+      "tags": ["WordPress", "CodeIgniter", "Migration"] },
+    { "icon": "🌩️", "title": "Cloudflare & Domain-Level Security",
+      "desc": "Integrated Cloudflare for DNS management, IP masking, SSL security and DDoS protection. Improved performance with load balancers and DNS optimization.",
+      "tags": ["Cloudflare", "DNS", "DDoS"] }
+  ],
+  "education": [
+    "B.A. — Delhi University (2021)",
+    "Certification Courses: AWS, Linux, and CCNA — Ducat",
+    "1-Year Computer Diploma"
+  ],
+  "languages": ["English", "Hindi"],
+  "interests": ["Cricket", "Music"],
+  "contact": {
+    "email": "piyushyadav2497@gmail.com",
+    "phone": "+919990349960",
+    "phoneDisplay": "+91 99903 49960",
+    "linkedin": "https://linkedin.com/in/piyush-yadav-b92863263",
+    "linkedinLabel": "piyush-yadav-b92863263",
+    "location": "Rohini, Delhi — 110086"
+  }
+}
